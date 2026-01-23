@@ -61,7 +61,7 @@
     "js-yaml": "^4.1.0",
     "jsonlint-mod": "^1.7.6",
     "jss": "latest",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "moment": "^2.30.1",
     "mui-datatables": "^4.3.0",
     "next": "^12.3.4",
